@@ -1,0 +1,164 @@
+export default function AsustemRegistrationForm() {
+  return (
+    <div className="min-h-screen bg-gradient-to-br from-red-700 via-red-800 to-black p-6 flex items-center justify-center">
+      <div className="w-full max-w-5xl bg-white rounded-3xl shadow-2xl overflow-hidden grid md:grid-cols-2">
+        {/* Left Section */}
+        <div className="bg-red-700 text-white p-10 flex flex-col justify-between">
+          <div>
+            <h1 className="text-4xl font-extrabold leading-tight mb-4">
+              ASUSTEM ROBOTICS ACADEMY
+            </h1>
+            <p className="text-lg opacity-90 mb-6">
+              JHS Graduate Program Registration
+            </p>
+
+            <div className="space-y-5">
+              <div className="bg-white/10 p-4 rounded-2xl">
+                <h2 className="font-bold text-xl mb-2">Cohort 1</h2>
+                <p>25th May - 13th July</p>
+                <ul className="list-disc ml-5 mt-2 text-sm">
+                  <li>Generative AI</li>
+                  <li>Computer Literacy</li>
+                </ul>
+              </div>
+
+              <div className="bg-white/10 p-4 rounded-2xl">
+                <h2 className="font-bold text-xl mb-2">Cohort 2</h2>
+                <p>20th July - 7th September</p>
+                <ul className="list-disc ml-5 mt-2 text-sm">
+                  <li>Robotics</li>
+                  <li>Drone Mastery</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-8 text-sm opacity-90 space-y-2">
+            <p><strong>Centers:</strong> Kumasi | Nsawam | Tantra</p>
+            <p><strong>Contact:</strong> 0246496099 / 0209594517</p>
+            <p><strong>Email:</strong> info@asustemrobotics.org</p>
+          </div>
+        </div>
+
+        {/* Right Section */}
+        <div className="p-8 md:p-10 bg-gray-50">
+          <div className="mb-8">
+            <h2 className="text-3xl font-bold text-gray-800">
+              Student Registration
+            </h2>
+            <p className="text-gray-500 mt-2">
+              Complete the form and make payment to secure admission.
+            </p>
+          </div>
+
+          <form className="space-y-5">
+            <div className="grid md:grid-cols-2 gap-4">
+              <div>
+                <label className="block text-sm font-medium mb-2">First Name</label>
+                <input
+                  type="text"
+                  placeholder="Enter first name"
+                  className="w-full border border-gray-300 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-red-600"
+                />
+              </div>
+
+              <div>
+                <label className="block text-sm font-medium mb-2">Last Name</label>
+                <input
+                  type="text"
+                  placeholder="Enter last name"
+                  className="w-full border border-gray-300 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-red-600"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label className="block text-sm font-medium mb-2">Student Phone Number</label>
+              <input
+                type="tel"
+                placeholder="024XXXXXXX"
+                className="w-full border border-gray-300 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-red-600"
+              />
+            </div>
+
+            <div>
+              <label className="block text-sm font-medium mb-2">Parent/Guardian Phone</label>
+              <input
+                type="tel"
+                placeholder="020XXXXXXX"
+                className="w-full border border-gray-300 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-red-600"
+              />
+            </div>
+
+            <div>
+              <label className="block text-sm font-medium mb-2">Email Address</label>
+              <input
+                type="email"
+                placeholder="example@email.com"
+                className="w-full border border-gray-300 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-red-600"
+              />
+            </div>
+
+            <div>
+              <label className="block text-sm font-medium mb-2">Select Program</label>
+              <select className="w-full border border-gray-300 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-red-600">
+                <option>Choose Program</option>
+                <option>Generative AI & Computer Literacy</option>
+                <option>Robotics & Drone Mastery</option>
+                <option>Mobile Application</option>
+              </select>
+            </div>
+
+            <div>
+              <label className="block text-sm font-medium mb-2">Select Center</label>
+              <select className="w-full border border-gray-300 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-red-600">
+                <option>Choose Center</option>
+                <option>Kumasi</option>
+                <option>Nsawam</option>
+                <option>Tantra</option>
+              </select>
+            </div>
+
+            <div className="bg-red-50 border border-red-200 rounded-2xl p-5">
+              <h3 className="font-bold text-lg text-red-700 mb-3">
+                Payment Details
+              </h3>
+
+              <div className="space-y-4">
+                <div>
+                  <label className="block text-sm font-medium mb-2">Payment Method</label>
+                  <select className="w-full border border-gray-300 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-red-600">
+                    <option>Mobile Money</option>
+                    <option>Visa / Mastercard</option>
+                    <option>Bank Transfer</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label className="block text-sm font-medium mb-2">Mobile Money Number</label>
+                  <input
+                    type="tel"
+                    placeholder="Enter MoMo Number"
+                    className="w-full border border-gray-300 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-red-600"
+                  />
+                </div>
+
+                <div className="flex items-center justify-between bg-white rounded-xl p-4 border">
+                  <span className="font-semibold">Registration Fee</span>
+                  <span className="text-2xl font-bold text-red-700">GHS 250</span>
+                </div>
+              </div>
+            </div>
+
+            <button
+              type="submit"
+              className="w-full bg-red-700 hover:bg-red-800 transition text-white font-bold py-4 rounded-2xl shadow-lg text-lg"
+            >
+              Complete Registration & Pay
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  );
+}
